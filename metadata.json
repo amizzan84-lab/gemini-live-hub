@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Live STS Agent",
+  "description": "Real-time speech-to-speech conversational agent powered by Gemini 3.1 Flash Live.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
